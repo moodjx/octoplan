@@ -1,0 +1,22 @@
+"""
+Prompt module for LLM prompt building and templates
+NOTE: PromptService has been moved to app.core.llm.prompt_service
+"""
+
+from .prompt_templates import (
+    SYSTEM_PROMPT,
+    BEHAVIORAL_INSTRUCTIONS,
+    RESPONSE_INSTRUCTIONS,
+    GOOGLE_CALENDAR_SETUP_PROMPT,
+    GOOGLE_CALENDAR_CONNECTED_CONFIRMATION,
+    GOOGLE_CALENDAR_CONNECTION_ERROR
+)
+
+__all__ = [
+    "SYSTEM_PROMPT",
+    "BEHAVIORAL_INSTRUCTIONS",
+    "RESPONSE_INSTRUCTIONS",
+    "GOOGLE_CALENDAR_SETUP_PROMPT",
+    "GOOGLE_CALENDAR_CONNECTED_CONFIRMATION",
+    "GOOGLE_CALENDAR_CONNECTION_ERROR"
+]

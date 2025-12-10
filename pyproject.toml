@@ -1,0 +1,29 @@
+[project]
+name = "octoplan"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiogram>=3.21.0",
+    "fastapi>=0.116.0",
+    "pydantic-settings>=2.10.1",
+    "pymongo>=4.13.2",
+    "python-dotenv>=1.1.1",
+    "uvicorn>=0.35.0",
+    "tenacity>=9.0.0",
+    "google-genai>=1.20.0",
+    "mcp[cli]>=1.11.0",
+    "google-api-python-client>=2.176.0",
+    "google-auth-httplib2>=0.2.0",
+    "google-auth-oauthlib>=1.2.2",
+    "pytest-asyncio>=1.1.0",
+    "fastmcp>=2.10.6",
+    "aiohttp>=3.12.14",
+    "aiomcache>=0.8.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.4.1",
+]
